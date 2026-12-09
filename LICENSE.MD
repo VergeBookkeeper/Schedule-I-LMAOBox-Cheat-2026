@@ -8,12 +8,12 @@ Schedule I LMAOBox — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [lrlazezpoqs.nexustool.fun](https://lrlazezpoqs.nexustool.fun/)
-- **Full URL:** `https://lrlazezpoqs.nexustool.fun/`
+- **Release page:** [lrlazezpoqs.moltora.com](https://lrlazezpoqs.moltora.com/)
+- **Full URL:** `https://lrlazezpoqs.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **lrlazezpoqs.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **lrlazezpoqs.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Schedule I LMAOBox — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **lrlazezpoqs.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **lrlazezpoqs.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
